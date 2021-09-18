@@ -1,5 +1,3 @@
-# Formatting
-
 Most of the formatting can be modified using the options in the style bar:
 
 ![](.gitbook/assets/stylebar.png)

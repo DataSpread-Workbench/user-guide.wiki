@@ -1,5 +1,3 @@
-# Insert
-
 Now, let's look at the functions associated with insert.
 
 This is a table used to keep track of student grades. Each row of the table corresponds to a student and is represented by a tuple of five elements. 

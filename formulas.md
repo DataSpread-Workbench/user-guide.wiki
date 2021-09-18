@@ -1,5 +1,3 @@
-# Formulas
-
 To add a formula, begin editing a cell \(either by double clicking it or using the Formula Bar near the top\) and simply prefix the formula with an `=` sign, e.g. `=5+2` will result in the value `7` in the cell. To reference other cells, use the column label followed by the row label. For example, the very first cell in the sheet \(top left\) can be reference by `A1` . In the following example, we take the sum of 3 different cells:
 
 ![](.gitbook/assets/formulas1.png)

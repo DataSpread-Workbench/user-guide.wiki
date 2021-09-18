@@ -1,5 +1,3 @@
-# Limitation
-
 1. Clicking on New in File should be able to create a new dataspread. However, it is not functioning at the moment. Clicking on New will have no effect.
 
 2. Clicking on Open in File should be able to open a existing dataspread. However, it is not functioning at the moment. Clicking on Open will have no effect.

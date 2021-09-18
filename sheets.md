@@ -1,5 +1,3 @@
-# Sheets
-
 For basic Sheet concepts and operations, please refer to the [Google Sheets User Guide](https://zapier.com/learn/google-sheets/google-sheets-tutorial/). DataSpread-Workbench provides most of the functionality of Google Sheets and has a similar interface.
 
 ## Basic Concepts

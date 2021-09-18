@@ -1,5 +1,3 @@
-# Other Features
-
 In the upper left-hand corner of the page, you'll see a functionality bar organized into seven categories, as illustrated below.
 
 ![dataspread_menu](.gitbook/assets/dataspread_menu.png)
