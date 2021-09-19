@@ -1,5 +1,5 @@
 # User Guide
-1. [Getting Started](Getting-Started)
+1. [Getting Started](Home)
 2. [Sheets](Sheets)
 3. [Formatting](Formatting)
 4. [Insert](Insert)
