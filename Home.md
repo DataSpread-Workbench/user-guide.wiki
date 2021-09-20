@@ -1,8 +1,3 @@
----
-description: 'http://www.dataspread.io'
----
-# Getting Started
-
 ## Intro
 
 DataSpread Workbench is a new application that combines a fully featured spreadsheet user interface with a powerful database backend. It can be used with your existing SQL databases, but adds all the functionality of a spreadsheet including formula evaluation, multiple simultaneous users, formatting, and a lot more! On top of that, you can use it without modifying your original database at all!
